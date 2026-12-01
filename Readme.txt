@@ -23,3 +23,6 @@ Version 1.2 (Fixes both old and new)
 -Fixed the Polaris system being permanently subsumed by hyperspace storms on the hyperspace campaign layer. Feedback regarding the clearing radius would be appreciated!
 -Finally fixed broken relations code regarding other factions in the sector. The hiigarans will no longer stick to their mortal enemy the Hegemony like a leech and should stick with factions intended to be aligned with properly.
 -Various generation fixes left over from Gotcha!'s work have been addresssed to use more modern modding practices (all this should do really is close up any potential miss-generation edge cases at save start when generating the Hiigaran faction).
+
+Version 1.3 (Update to Latest)
+-Updated to 0.98.5a-RC9

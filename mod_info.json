@@ -4,9 +4,9 @@
   "author":"ZeroNexus",
   "totalConversion":"false",
   "utility":"false",
-  "version":"1.2",
+  "version":"1.3",
   "description":"Descended from a planet called 'Hiigara', the Hiigarans made it to this universe nearly a century ago, during the Great Exile. Using their technological knowledge that was brought along from home, they now try to get by, avoiding conflict but readying themselves for the day the Hiigaran people have to face extinction.",
-  "gameVersion":"0.98a",
+  "gameVersion":"0.98.5a-RC9",
   "jars":["jars/Hiigaran Descendants.jar"],
   "modPlugin":"data.scripts.world.HiiModPlugin",
   "dependencies": [

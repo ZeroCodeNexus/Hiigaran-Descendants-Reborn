@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Hiigaran Descendants">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/jars/Hiigaran Descendants.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="file://$PROJECT_DIR$/../Starsector Modding Library/GraphicsLib/jars/javadoc" />
+    </JAVADOC>
+    <SOURCES />
+  </library>
+</component>

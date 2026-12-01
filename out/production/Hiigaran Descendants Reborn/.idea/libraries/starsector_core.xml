@@ -1,0 +1,19 @@
+<component name="libraryTable">
+  <library name="starsector-core">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/fs.common_obf.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/fs.sound_obf.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/json.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/log4j-1.2.9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/lwjgl.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/lwjgl_util.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/starfarer.api.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/starfarer_obf.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/xstream-1.4.10.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../Starsector Modding Library/starsector-core/starfarer.api.zip!/" />
+    </SOURCES>
+  </library>
+</component>
